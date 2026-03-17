@@ -17,7 +17,7 @@ function Layout() {
         <div className="flex items-center">
           <div className="mr-8">
             <h2 className="m-0 text-xl">{user?.clinicName || "Admin"}</h2>
-            <span className="mt-1 px-4 py-1 text-sm rounded-2xl text-blue-400 bg-white border border-blue-100">
+            <span className="mt-1 px-4 py-1 text-sm rounded-2xl text-blue-400 bg-white border border-blue-200">
               {user?.role?.toUpperCase()}
             </span>
           </div>
